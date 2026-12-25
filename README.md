@@ -7,6 +7,7 @@
 [![CI](https://github.com/sashwat2212/dasv/actions/workflows/ci.yml/badge.svg)](https://github.com/sashwat2212/dasv/actions/workflows/ci.yml)
 [![dasv-action](https://github.com/sashwat2212/dasv/actions/workflows/dasv-action-ci.yml/badge.svg)](https://github.com/sashwat2212/dasv/actions/workflows/dasv-action-ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/dasv?color=blue&label=PyPI)](https://pypi.org/project/dasv/)
+[![PyPI Downloads](https://img.shields.io/pypi/dm/dasv.svg?color=22c55e&label=downloads)](https://pypistats.org/packages/dasv)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776ab.svg)](https://www.python.org/downloads/)
 [![GitHub Action](https://img.shields.io/badge/GitHub_Action-dasv%40v1-2088ff.svg?logo=github-actions&logoColor=white)](https://github.com/sashwat2212/dasv/blob/main/action.yml)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-22c55e.svg)](./LICENSE)
@@ -216,6 +217,11 @@ If you use `dasv`, the 45-environment public audit dataset, or the LoRA-Dr.GRPO 
   license = {Apache-2.0}
 }
 ```
+
+## Related ML Systems Projects
+
+- **[`manifolddiff`](https://github.com/sashwat2212/manifolddiff)** ([PyPI](https://pypi.org/project/manifolddiff/) · [Live 3D Atlas](https://manifolddiff-atlas.sashwat2212.workers.dev)) — Intrinsic Riemannian & Fisher-Rao geometry `git diff` for neural checkpoints, LoRA adapters, and 4-bit quantized LLMs (`arXiv:2603.28764`, fused `@triton.jit` kernel).
+- **[`loraspec`](https://github.com/sashwat2212/loraspec)** ([PyPI](https://pypi.org/project/loraspec/)) — Pre-flight Grassmann/SVD subspace collision auditor, factorized `KnOTS` alignment merger, and `@triton.jit` Top-k `Arrow-SGMV` multi-LoRA serving engine.
 
 ## Contributing, Security & License
 
